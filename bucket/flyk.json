@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/DyausQ/flyk/releases/download/v0.3.8/flyk-windows-amd64.exe#/flyk.exe",
-            "hash": "b6f85e80182fd3a529f6ced19ec6b3cf97303c0e093f16e8b02bcf08313e548d"
+            "hash": "295124cfbfd1b222e82dd157ff95e74345e7b036d90f2a1d5ffb90921a311954"
         },
         "arm64": {
             "url": "https://github.com/DyausQ/flyk/releases/download/v0.3.8/flyk-windows-arm64.exe#/flyk.exe",
-            "hash": "13d0ebb9929cfa87973a467f2f126ab42a5e8b1b88156d667c90ae982efd83d7"
+            "hash": "e25c3b100821d70df8f0ba4b6b26353624c828189c785ccf72a901d24d0d5b59"
         }
     },
     "bin": "flyk.exe",
