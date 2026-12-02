@@ -1,16 +1,16 @@
 {
-    "version": "0.3.8",
+    "version": "0.4.1",
     "description": "All-in-one Hugging Face, PyPI and GitHub package manager with 90+ built-in developer utilities.",
     "homepage": "https://github.com/DyausQ/flyk",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DyausQ/flyk/releases/download/v0.3.8/flyk-windows-amd64.exe#/flyk.exe",
-            "hash": "295124cfbfd1b222e82dd157ff95e74345e7b036d90f2a1d5ffb90921a311954"
+            "url": "https://github.com/DyausQ/flyk/releases/download/v0.4.1/flyk-windows-amd64.exe#/flyk.exe",
+            "hash": "9a876fcae70c53315f303aa69be928db103e204ce07990b191b29f1f5bff1d7a"
         },
         "arm64": {
-            "url": "https://github.com/DyausQ/flyk/releases/download/v0.3.8/flyk-windows-arm64.exe#/flyk.exe",
-            "hash": "e25c3b100821d70df8f0ba4b6b26353624c828189c785ccf72a901d24d0d5b59"
+            "url": "https://github.com/DyausQ/flyk/releases/download/v0.4.1/flyk-windows-arm64.exe#/flyk.exe",
+            "hash": "19f4cc51be83567d11744c799f1aebeccb0fd115af9d9a70e228babfb4a26f62"
         }
     },
     "bin": "flyk.exe",
